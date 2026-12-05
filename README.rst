@@ -59,3 +59,4 @@ For larger changes consider opening an issue first to discuss the change. Below 
 * All your code must be typed. Test your typing with ``make type``. In rare cases it might be hard/impractical to add typing.
   Point it out if that is the case and add a short description why we could do without.
 * Add tests that cover the newly added (or changed if applicable) code. Use ``make test`` and ``make coverage``.
+
