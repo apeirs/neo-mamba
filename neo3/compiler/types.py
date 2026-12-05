@@ -299,3 +299,4 @@ def _type_of_folded(v: object) -> Optional[Type]:
     if isinstance(v, bytes):
         return BYTES
     return None
+# scratch
